@@ -4,6 +4,8 @@ REST API for **Coderr**, a freelancer platform where business users offer
 services in three packages (basic, standard, premium) and customers order
 and review them. Built with **Django** and the **Django REST Framework**.
 
+**Live demo:** <https://coderr.raphael-neuberger.de> – with guest login, the demo data is reset every night.
+
 The frontend is **not** part of this repository. It is provided by the
 Developer Akademie: <https://github.com/Developer-Akademie-Backendkurs/project.Coderr>
 
